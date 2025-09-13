@@ -1,0 +1,3 @@
+/home/student/workspace/code/lab0/build/CMakeFiles/hellonetwork.dir
+/home/student/workspace/code/lab0/build/CMakeFiles/edit_cache.dir
+/home/student/workspace/code/lab0/build/CMakeFiles/rebuild_cache.dir
